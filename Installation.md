@@ -1,6 +1,4 @@
-## Installation
-
-### Prerequisites
+# Prerequisites
 
 *   Anaconda3
 *   CMake (version >= 3.5)
@@ -8,7 +6,7 @@
 *   Windows only
     *   Visual studio 14 (2015)
 
-### Python environment
+# Python environment
 
 Create a conda environment with the following packages:
  *   tensorflow-gpu
@@ -23,9 +21,9 @@ Create a conda environment with the following packages:
  pip install tensorflow-gpu opencv-python matplotlib joblib pillow
  ```
 
-### Building ops
+# Building ops
 
-#### Linux
+## Linux
 
 In a terminal with the conda environment activated:
 
@@ -38,7 +36,7 @@ cmake --build . --config Release --target install
 
 Note that the built custom ops (e.g libcorrelation_op.so) must be in the `build` folder.
 
-#### Windows
+## Windows
 
 In powershell with the conda environment activated:
 
@@ -51,7 +49,7 @@ cmake --build . --config Release --target install
 
 Note that the built custom ops (e.g correlation_op.dll) must be in the `build` folder.
 
-#### Common gotchas
+## Common gotchas
 
 After running cmake, you must look for ```CUDA was found``` in the console output:
 
