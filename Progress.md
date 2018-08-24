@@ -1,4 +1,4 @@
-# PWCNet
+# PWC Net
 
 ## Network architecture
 
