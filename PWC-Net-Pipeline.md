@@ -6,7 +6,7 @@
 
 2.  Organize the files into the following format:
 
-    For Sintel this might look like:
+    For [Sintel](http://sintel.is.tue.mpg.de/downloads) this might look like:
     ```
     training_dataset
         clean
@@ -25,7 +25,7 @@
             temple_3
     ```
     
-    For FlyingChairs this might look like:
+    For [FlyingChairs](https://lmb.informatik.uni-freiburg.de/resources/datasets/FlyingChairs.en.html) this might look like:
     ```
     training_dataset
         data
@@ -38,7 +38,7 @@
             ...
     ```
     
-    For FlyingThings this might look like:
+    For (FlyingThings)[https://lmb.informatik.uni-freiburg.de/resources/datasets/SceneFlowDatasets.en.html] this might look like:
     ```
     training_dataset
         frames
