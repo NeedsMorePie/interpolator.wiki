@@ -5,7 +5,7 @@
 1.  Download [DAVIS](https://davischallenge.org/davis2017/code.html).
 
 2.  If you wish to add more images, be sure that they are organized like DAVIS.
-    For example, in DAVIS/JPEGImages/(480p | 1080p), the structure is:
+    For example, in DAVIS/JPEGImages/480p, the structure is:
 
     ```
     <directory to images>
