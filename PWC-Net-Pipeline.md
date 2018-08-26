@@ -38,7 +38,7 @@
             ...
     ```
     
-    For (FlyingThings)[https://lmb.informatik.uni-freiburg.de/resources/datasets/SceneFlowDatasets.en.html] this might look like:
+    For [FlyingThings](https://lmb.informatik.uni-freiburg.de/resources/datasets/SceneFlowDatasets.en.html) this might look like:
     ```
     training_dataset
         frames
