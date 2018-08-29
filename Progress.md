@@ -44,7 +44,7 @@
 
 ## Experiments
 
-**Status:** Not started
+**Status:** Started
 
 **TODOs:**
 * Unsupervised fine tuning.
