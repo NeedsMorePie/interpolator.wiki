@@ -35,6 +35,7 @@ cmake --build . --config Release --target install
 ```
 
 After running cmake, you must look for ```CUDA was found``` in the console output, otherwise the ops will be compiled without CUDA.
+
 Note that the built custom ops (e.g libcorrelation_op.so) must be in the `build` folder.
 
 ## Windows
@@ -49,6 +50,7 @@ cmake --build . --config Release --target install
 ```
 
 After running cmake, you must look for ```CUDA was found``` in the console output, otherwise the ops will be compiled without CUDA.
+
 Note that the built custom ops (e.g correlation_op.dll) must be in the `build` folder.
 
 ## Common gotchas
