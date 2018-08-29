@@ -34,8 +34,6 @@ cmake ..
 cmake --build . --config Release --target install
 ```
 
-After running cmake, you must look for ```CUDA was found``` in the console output, otherwise the ops will be compiled without CUDA.
-
 Note that the built custom ops (e.g libcorrelation_op.so) must be in the `build` folder.
 
 ## Windows
@@ -49,13 +47,12 @@ cmake -G "Visual Studio 14 2015 Win64" ..
 cmake --build . --config Release --target install
 ```
 
-After running cmake, you must look for ```CUDA was found``` in the console output, otherwise the ops will be compiled without CUDA.
-
 Note that the built custom ops (e.g correlation_op.dll) must be in the `build` folder.
 
 ## Common gotchas
 
 ### CUDA not found
+
 If cmake can't find CUDA, you may need to manually pass it the toolkit's root path:
 
 ```
