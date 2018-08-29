@@ -14,6 +14,7 @@
 * ~~Context network.~~
 * ~~Loss function.~~
 * ~~Tensorboard summaries.~~
+* ~~Multi GPU.~~
 
 ## Dataset
 
@@ -47,6 +48,8 @@
 
 **TODOs:**
 * Unsupervised fine tuning.
+  * ~~Integrating the UnFlow loss.~~
+  * Training with the UnFlow loss.
 * Splined optical flow.
 * Context extraction from more layers (maybe deeper ones).
 
