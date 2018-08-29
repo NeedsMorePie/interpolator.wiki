@@ -53,10 +53,13 @@ Note that the built custom ops (e.g correlation_op.dll) must be in the `build` f
 
 ## Common gotchas
 
+### CUDA not found
 If cmake can't find CUDA, you may need to manually pass it the toolkit's root path:
 
 ```
 cmake -D CUDA_TOOLKIT_ROOT_DIR=/path/to/cuda ..
 ```
+
+### TF_LIB_DIR not found
 
 If you get an error saying ```TF_LIB_DIR could not be found. Make sure you are running this in an environment with Tensorflow installed.``` that likely means you haven't activated your conda environment.
