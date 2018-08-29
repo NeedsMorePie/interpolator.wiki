@@ -1,5 +1,5 @@
 <sub>
-<h5><b>Credits</b></h5>
+<h2><b>Credits</b></h2>
 <p>
 <a href="https://arxiv.org/abs/1709.02371">PWC Net</a> &middot;
 <a href="https://arxiv.org/abs/1711.07837">UnFlow</a> &middot;
